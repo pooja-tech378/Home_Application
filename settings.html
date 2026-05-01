@@ -1,0 +1,55 @@
+<link rel="stylesheet" href="style.css">
+<div class="settings-page">
+    <div class="sidebar">
+        <h2>Settings</h2>
+        <div class="menu-item active" onclick="showSection('profile')">Profile</div>
+        <div class="menu-item" onclick="showSection('apperance')">Apperance</div>
+        <div class="menu-item" onclick="showSection('notifications')">Notifications</div>
+        <div class="menu-item" onclick="showSection('security')">Security</div>
+    </div>
+
+<div class="content">
+    <div id="profile" class="section active">
+        <h3>Profile</h3>
+        <input type="text" placeholder="Name">
+         <input type="email" placeholder="Email">
+          <input type="text" placeholder="Address">
+          <button>Save</button>
+    </div>
+    <div id="apperance" class="section">
+        <h3>Apperance</h3>
+        <div class="setting-row">
+            <span>Dark Mode</span>
+            <label class="switch">
+                <input type="checkbox" onclick="toggleDarkMode()">
+                <span class="slider"></span>
+            </label>
+        </div>
+    </div>
+    <div id="notifications" class="section">
+        <h3>Notifications</h3>
+        <div class="setting-row">
+             <span>Order Updates</span>
+            <label class="switch">
+                <input type="checkbox" checked>
+                <span class="slider"></span>
+            </label>
+        </div>
+        <div class="setting-row">
+             <span>Offers</span>
+            <label class="switch">
+                <input type="checkbox" >
+                <span class="slider"></span>
+            </label>
+        </div>
+    </div>
+    <div id="security" class="section">
+        <h3>Security</h3>
+        <input type="password" placeholder="New password">
+        <button>Change Password</button>
+        <button class="logout">Logout</button>
+    </div>
+</div>
+</div>
+<script src="script.js"></script>
+<link rel="stylesheet" href="style.css">
